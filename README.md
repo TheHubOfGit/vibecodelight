@@ -45,4 +45,4 @@ hdiutil create -volname "VibeCode Light" -srcfolder "dist/VibeCode Light.app" -o
 
 - Requires macOS 14 or newer.
 - The local build script ad-hoc signs the app.
-- The original Python utilities remain in the repo as probes and reference scripts.
+- `original_test_script.py` is the original Python prototype kept for reference.
